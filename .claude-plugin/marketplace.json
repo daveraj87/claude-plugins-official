@@ -2380,6 +2380,16 @@
       "homepage": "https://github.com/NVIDIA/skills"
     },
     {
+      "name": "omniroute",
+      "description": "OmniRoute MCP server: free, open-source AI gateway that unifies access to 340+ providers and 1,200+ models behind a single endpoint, with automatic provider fallback and token compression. No API keys required to get started.",
+      "category": "development",
+      "source": "./external_plugins/omniroute",
+      "homepage": "https://github.com/diegosouzapw/OmniRoute",
+      "tags": [
+        "community-managed"
+      ]
+    },
+    {
       "name": "oracle-ai-data-platform-workbench-databricks-migrator",
       "description": "Drive the Oracle AI Data Platform (AIDP) Databricks Migration Toolkit in natural language. Plans and executes automated Databricks → AIDP migrations of notebooks, jobs, schedules, and catalog DDL — Pass-1 dependency rewrite + Pass-2 cell-by-cell execute/verify/fix on a live AIDP cluster with Claude.",
       "author": {
