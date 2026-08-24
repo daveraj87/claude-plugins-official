@@ -1,0 +1,7 @@
+{
+  "name": "omniroute",
+  "description": "OmniRoute MCP server: free, open-source AI gateway that unifies access to 340+ providers and 1,200+ models behind a single endpoint, with automatic provider fallback and token compression. No API keys required to get started.",
+  "author": {
+    "name": "diegosouzapw"
+  }
+}
