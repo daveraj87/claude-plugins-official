@@ -1505,6 +1505,20 @@
       "homepage": "https://github.com/gemini-cli-extensions/firestore-native"
     },
     {
+      "name": "flick",
+      "description": "Turn a video, public video link, or transcript into original short-form scene animations with Remotion. Creates a timestamped transcript, plans one named scene per transcript beat for approval, builds each as an independent Remotion composition with action-matched sound effects, and opens Remotion Studio for review.",
+      "author": {
+        "name": "Creatorberry"
+      },
+      "category": "design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Creatorberry/flick.git",
+        "sha": "7b43a68a977a11372dce6900fd15243cd3f053fd"
+      },
+      "homepage": "https://www.creatorberry.com/"
+    },
+    {
       "name": "forge-skills",
       "description": "Forge-focused skills and MCP configuration for Atlassian Forge: scaffold and deploy apps (forge create, templates, dev spaces), build Teamwork Graph connectors for Rovo Search/Rovo Chat, pre-deploy review, systematic debugging, plus Forge docs and Atlassian Design System lookups via MCP.",
       "author": {
